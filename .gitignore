@@ -1,0 +1,49 @@
+# --- Segredos (NUNCA commitar) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.aws/
+credentials
+secrets/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+.coverage
+htmlcov/
+
+# --- Dados locais ---
+data/*
+!data/sample/
+data/sample/*
+!data/sample/.gitkeep
+*.parquet
+*.csv
+spark-warehouse/
+metastore_db/
+derby.log
+
+# --- Docker / SQL Server local ---
+docker/mssql-data/
+
+# --- Terraform / infra ---
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# --- IDE / SO ---
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
